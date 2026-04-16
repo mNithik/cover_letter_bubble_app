@@ -1,0 +1,11 @@
+Dear {greeting_name},
+
+I am excited to apply for the {role} role at {company}. With my background in {highlights}, I can contribute to {company_need}.
+
+In previous work, I have {evidence}. I am especially drawn to this opportunity because {company_reason}.
+
+Thank you for your time and consideration. I would welcome the chance to discuss how my experience aligns with your needs.
+
+Sincerely,
+{full_name}
+{email} | {linkedin} | {github}
